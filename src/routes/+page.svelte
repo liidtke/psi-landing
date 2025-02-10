@@ -100,7 +100,7 @@
       <a class="inverted" href="mailto:majulia.marques@gmail.com"
         >Email: majulia.marques@gmail.com</a
       >
-      <a class="inverted" href="http://instagram.com/ouse.pensar"
+      <a class="inverted" href="http://instagram.com/psi.majumarques"
         >Instagram: @psi.majumarques
       </a>
     </section>
