@@ -101,7 +101,7 @@
         >Email: majulia.marques@gmail.com</a
       >
       <a class="inverted" href="http://instagram.com/ouse.pensar"
-        >Instagram: @ouse.pensar
+        >Instagram: @psi.majumarques
       </a>
     </section>
   </div>
